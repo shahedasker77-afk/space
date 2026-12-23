@@ -1,0 +1,3082 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  min-height: 100vh;
+   background: #0f0820;
+
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: rgba(26, 11, 46, 0.35);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(196, 181, 253, 0.25);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #f0abfc, #a5f3fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #f0abfc;
+}
+
+ .navbar ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hero */
+
+.hero {
+  position: relative;
+ 
+  display: flex;
+  align-items: center;
+  padding: 0 6%;
+   min-height: 100vh;
+  padding-top: 4rem;
+  box-sizing: border-box;
+  background:
+    linear-gradient(to right, rgba(15, 8, 32, 0.75) 20%, rgba(15, 8, 32, 0) 65%),
+    url("image/hero.png.png")  65% center / cover no-repeat;
+}
+
+.hero-text {
+  
+  max-width: 60%; 
+   filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.7));
+  
+}
+
+/* العنوان */
+.hero h1 {
+   font-size: clamp(3rem, 6vw, 5.5rem);
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0 0 1rem;
+  color: white;
+   text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.6),
+    0 0 30px rgba(167, 139, 250, 0.8),
+    0 0 60px rgba(217, 70, 239, 0.6);
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, #f0abfc, #a78bfa, #67e8f9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero h1 {
+  text-shadow: none;
+}
+
+.hero p {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* الزر */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2.2rem;
+  border-radius: 2rem;
+  background: linear-gradient(90deg, #f0abfc, #a5f3fc);
+  color: #2a1a54;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 0 25px rgba(240, 171, 252, 0.6);
+}
+
+
+
+/* فقاعة نوفا */
+.bubble {
+  position: absolute;
+  right: 17%;
+  bottom: 22%;
+  padding: 0.9rem 1.3rem;
+  border: 2px solid #a78bfa;
+  border-radius: 1.4rem;
+  background: rgba(20, 10, 45, 0.85);
+  box-shadow: 0 0 25px rgba(167, 139, 250, 0.7);
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+  line-height: 1.5;
+ 
+}
+
+/* السهم اللي يشاور على الروبوت */
+.bubble::after {
+  content: "";
+  position: absolute;
+  right: -0.7rem;
+  bottom: 1.4rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  background: rgba(20, 10, 45, 0.95);
+  border-right: 2px solid #a78bfa;
+  border-bottom: 2px solid #a78bfa;
+  transform: rotate(-45deg);
+}
+/* حركة طفو فقاعة نوفا */
+.bubble {
+    animation: bubbleFloat 3s ease-in-out infinite;
+}
+
+/* حركة الصعود والنزول */
+@keyframes bubbleFloat {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-18px) rotate(2deg);
+    }
+
+}
+
+/* ===== SOLAR SYSTEM SECTION ===== */
+
+.solar-system {
+  position: relative;
+  padding: 110px 8%;
+    background: #1a0b2e;
+  background-image: url("image/soler.png.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* Section Header */
+
+.solar-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 65px;
+}
+
+.section-tag {
+  color: #8be9ff;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.solar-header h2 {
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.solar-header h2 span {
+  color: #8be9ff;
+}
+
+.solar-header p {
+  color: #b9b4d0;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* Sun Card */
+
+.sun-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+  background: #1a0b2e;
+  border: 2px solid #ffaa00;
+  border-radius: 20px;
+  animation: glow 3s infinite;
+}
+
+.sun-card img {
+  width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+  animation: spin 18s linear infinite;
+}
+
+@keyframes glow {
+  50% { box-shadow: 0 0 50px orange; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+ /* ===== SOLAR SYSTEM CARDS - نسخة مدمجة ===== */
+
+/* معلومات الشمس */
+.planet-info span {
+  color: #8be9ff;
+  font-size: 12px;
+}
+
+.planet-info h3 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.planet-info p {
+  color: #c4bfd7;
+  line-height: 1.8;
+}
+
+/* شبكة الكواكب */
+.planets-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* كرت الكوكب */
+.planet-card {
+  position: relative;
+  text-align: center;
+  padding: 20px 10px;
+  border-radius: 22px;
+  background: #1a0b2e;
+  border: 2px solid rgba(196, 181, 253, 0.5);
+  box-shadow: 0 0 25px rgba(167, 139, 250, 0.6);
+  transition: all 0.4s ease;
+}
+
+.planet-card:hover {
+  transform: translateY(-12px) scale(1.05);
+  border-color: #f0abfc;
+  box-shadow: 0 0 35px rgba(240, 171, 252, 0.8);
+}
+
+.planet-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  transition: transform 0.6s ease;
+}
+
+.planet-card:hover img {
+  transform: rotate(20deg) scale(1.2);
+}
+
+.planet-card h3 {
+  font-size: 18px;
+  margin: 15px 0 8px;
+}
+
+.planet-card p {
+  color: #b9b4d0;
+  font-size: 12px;
+  line-height: 1.6;
+  min-height: 55px;
+}
+
+.planet-card span {
+  display: inline-block;
+  margin-top: 10px;
+  color: #8be9ff;
+  font-size: 10px;
+}
+
+/* طريقة عرض المعلومات - تضغطي تطلع */
+.planet-card details,
+.sun-card details {
+  margin-top: 8px;
+}
+
+.planet-card summary,
+.sun-card summary {
+  cursor: pointer;
+  color: #8be9ff;
+  font-size: 12px;
+  list-style: none;
+}
+
+.planet-card details p,
+.sun-card details p {
+  font-size: 12px;
+  color: #d8d2f0;
+  line-height: 1.6;
+  min-height: auto;
+  margin: 8px 0 0;
+  background: rgba(255,255,255,0.08);
+  padding: 8px;
+  border-radius: 10px;
+}
+
+/* كرت الشمس - كان ناقص */
+.sun-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+  margin-bottom: 40px;
+  background: #1a0b2e;
+  border: 2px solid #ffaa00;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.sun-card img {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  mix-blend-mode: screen;
+  transition: transform 0.6s ease;
+}
+
+.sun-card:hover img {
+  transform: rotate(20deg) scale(1.1);
+}
+
+.sun-card .secret {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  color: #ffcc80;
+  font-size: 12px;
+}
+
+.sun-card:hover .secret {
+  max-height: 80px;
+  opacity: 1;
+}
+
+/* المعلومة مخفية في البداية - من الشيت: transition */
+.planet-card .secret,
+.sun-card .secret {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  color: #ffcc80;
+  font-size: 12px;
+  min-height: 0;
+}
+
+/* لما تحطي الماوس تطلع - من الشيت: :hover */
+.planet-card:hover .secret,
+.sun-card:hover .secret {
+  max-height: 80px;
+  opacity: 1;
+  transform: translateY(5px);
+}
+
+/* ===== كروت الكواكب (م10: transition + :hover + animation) ===== */
+.planet-card:hover {
+  background: #3b1a6e;   /* بنفسجي أفتح شوية من الأصلي */
+}
+
+/* فكرة زيادة من المحاضرة: الكوكب ينبض مثل pulse في الشريحة 9 */
+.planet-card:hover img {
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: rotate(20deg) scale(1.2); }
+  50%      { transform: rotate(20deg) scale(1.4); }
+}
+
+/* ===== كرت الشمس: لون دافي مختلف باش يبان ===== */
+.sun-card:hover {
+  background: #4a2200;   /* بني برتقالي غامق */
+  border-color: #ffd166; /* إطار ذهبي */
+}
+
+
+
+
+/* السهم اللي لوطا زي الصورة */
+.card-arrow {
+  display: block;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  margin: 12px auto 0;
+  border-radius: 50%;
+  background: #2a1a54;
+  color: white;
+  font-size: 16px;
+}
+
+/* Footer */
+
+.solar-footer {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.solar-footer h3 {
+  font-size: 25px;
+  color: #a9eaff;
+}
+
+.solar-footer p {
+  color: #aaa3c5;
+  margin-top: 15px;
+}
+/* ===== Typewriter: كتابة + مسح (م11) ===== */
+.line1, .line2 {
+  display: block;
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.line1 { animation: type1 10s steps(7) infinite; }
+.line2 { animation: type2 10s steps(12) infinite; }
+
+/* السطر الأول: ينكتب أول، ويتمسح آخر */
+@keyframes type1 {
+  0%   { width: 0; }
+  15%  { width: 8ch; }   /* كتابة */
+  85%  { width: 8ch; }   /* وقفة */
+  95%, 100% { width: 0; } /* مسح */
+}
+
+/* السطر الثاني: ينكتب بعد الأول، ويتمسح قبله */
+@keyframes type2 {
+  0%, 15% { width: 0; }
+  40%  { width: 14ch; }  /* كتابة */
+  70%  { width: 14ch; }  /* وقفة */
+  85%, 100% { width: 0; } /* مسح */
+}
+
+/* Responsive Design - من المحاضرة 9 */
+
+
+/* ==========================
+   GALAXY MUSEUM
+========================== */
+
+.galaxy-museum {
+    position: relative;
+    padding: 100px 7%;
+    min-height: 100vh;
+    overflow: hidden;
+
+    background:
+    radial-gradient(ellipse at 50% 50%,
+    #21103d 0%,
+    #10091f 45%,
+    #05030d 100%);
+
+    color: white;
+}
+
+
+/* Container */
+
+.museum-container {
+
+    max-width: 1250px;
+    margin: auto;
+
+}
+
+
+/* Heading */
+
+.museum-heading {
+
+    text-align: center;
+    margin-bottom: 60px;
+
+}
+
+.museum-heading span {
+
+    color: #c49aff;
+    font-size: 12px;
+    letter-spacing: 5px;
+
+}
+
+.museum-heading h2 {
+
+    font-size: clamp(35px, 5vw, 65px);
+    margin: 18px 0;
+
+    letter-spacing: 4px;
+
+}
+
+.museum-heading strong {
+
+    color: #bd8cff;
+
+    text-shadow:
+    0 0 20px #9c55ff;
+
+}
+
+.museum-heading p {
+
+    color: #bdb4d2;
+    font-size: 15px;
+
+}
+
+
+/* Explorer */
+
+.galaxy-explorer {
+
+    display: grid;
+
+    grid-template-columns: 1fr 300px;
+
+    gap: 30px;
+
+    align-items: stretch;
+
+}
+
+
+/* Hide Radio Buttons */
+
+.galaxy-explorer input {
+
+    display: none;
+
+}
+
+
+/* Main Display */
+
+.galaxy-display {
+
+    position: relative;
+
+    min-height: 550px;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    background: #100a20;
+
+    border: 1px solid rgba(190,140,255,0.2);
+
+}
+
+
+/* Slides */
+
+.galaxy-slide {
+
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: opacity 0.6s ease,
+                visibility 0.6s ease;
+
+}
+
+.galaxy-slide img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 1s ease;
+
+}
+
+.galaxy-slide:hover img {
+
+    transform: scale(1.06);
+
+}
+
+
+/* Image Overlay */
+
+.galaxy-slide::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+    linear-gradient(
+        to top,
+        rgba(8,5,20,0.95),
+        transparent 75%
+    );
+
+}
+
+
+/* Description */
+
+/* Animated Galaxy Information */
+
+.galaxy-description {
+
+    position: absolute;
+
+    bottom: 45px;
+    left: 40px;
+
+    z-index: 4;
+
+    max-width: 450px;
+
+    opacity: 0;
+
+    transform: translateY(60px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+
+}
+
+/* Show Information on Hover */
+
+.galaxy-slide:hover .galaxy-description {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* Dark Overlay */
+
+.galaxy-slide::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2;
+
+    background: linear-gradient(
+        to top,
+        rgba(8, 5, 25, 0.98),
+        rgba(20, 10, 40, 0.1) 75%
+    );
+
+}
+
+/* Show Selected Galaxy */
+
+#galaxy1:checked ~ .galaxy-display .slide1,
+#galaxy2:checked ~ .galaxy-display .slide2,
+#galaxy3:checked ~ .galaxy-display .slide3,
+#galaxy4:checked ~ .galaxy-display .slide4 {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+/* Navigation */
+
+.galaxy-navigation {
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.04);
+
+    border: 1px solid rgba(190,140,255,0.2);
+
+    backdrop-filter: blur(15px);
+
+}
+
+.nav-title {
+
+    display: block;
+
+    color: #c49aff;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Galaxy Options */
+
+.galaxy-option {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px 10px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.galaxy-option:hover {
+
+    background: rgba(175,120,255,0.1);
+
+    padding-left: 18px;
+
+}
+
+.galaxy-option > span {
+
+    color: #a58bc9;
+
+    font-size: 13px;
+
+}
+
+.galaxy-option h4 {
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    margin: 0 0 7px;
+
+}
+
+.galaxy-option small {
+
+    color: #a99cbd;
+
+    font-size: 10px;
+
+}
+
+.galaxy-option b {
+
+    margin-left: auto;
+
+    color: #c69aff;
+
+    font-size: 20px;
+
+}
+
+
+/* Active Option */
+
+#galaxy1:checked ~ .galaxy-navigation .option1,
+#galaxy2:checked ~ .galaxy-navigation .option2,
+#galaxy3:checked ~ .galaxy-navigation .option3,
+#galaxy4:checked ~ .galaxy-navigation .option4 {
+
+    background: rgba(175,120,255,0.16);
+
+    border-left: 3px solid #c18aff;
+
+    padding-left: 15px;
+
+}
+
+
+/* Navigation Footer */
+
+.navigation-footer {
+
+    color: #a99cbd;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+
+/* Bottom Quote */
+
+.museum-footer {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-top: 60px;
+
+    text-align: center;
+
+}
+
+.museum-footer span {
+
+    color: #c18aff;
+
+    font-size: 25px;
+
+}
+
+.museum-footer p {
+
+    color: #d1c4e6;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* Purple Glowing Borders */
+
+.galaxy-display,
+.galaxy-navigation {
+
+    position: relative;
+
+    border: 1px solid transparent;
+
+    background:
+        linear-gradient(#100a20, #100a20) padding-box,
+        conic-gradient(
+            from var(--angle),
+            transparent,
+            #a855f7,
+            #e0b3ff,
+            #7c3aed,
+            transparent 40%
+        ) border-box;
+
+    animation: borderGlow 5s linear infinite;
+
+    box-shadow:
+        0 0 15px rgba(168, 85, 247, 0.15),
+        0 0 30px rgba(168, 85, 247, 0.08);
+
+}
+
+@property --angle {
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes borderGlow {
+
+    to {
+        --angle: 360deg;
+    }
+
+}
+
+/* Hover Glow */
+
+.galaxy-display:hover,
+.galaxy-navigation:hover {
+
+    box-shadow:
+        0 0 20px rgba(168, 85, 247, 0.35),
+        0 0 40px rgba(168, 85, 247, 0.2);
+
+}
+/* ===== Animated Stars Background ===== */
+
+.galaxy-museum {
+    background:
+        radial-gradient(circle at 20% 30%, #30204f, transparent 40%),
+        radial-gradient(circle at 80% 70%, #241044, transparent 40%),
+        #080615;
+}
+
+/* النجوم المتحركة */
+.galaxy-museum::before,
+.galaxy-museum::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white 50%, transparent),
+        radial-gradient(2px 2px at 70% 20%, #c4a5ff 50%, transparent),
+        radial-gradient(1px 1px at 40% 80%, white 50%, transparent),
+        radial-gradient(2px 2px at 85% 60%, #a5f3fc 50%, transparent),
+        radial-gradient(1px 1px at 10% 70%, white 50%, transparent),
+        radial-gradient(2px 2px at 55% 45%, #e9d5ff 50%, transparent);
+
+    background-size: 350px 350px;
+    animation: starsMove 35s linear infinite;
+    z-index: 0;
+}
+
+.galaxy-museum::after {
+    background-size: 500px 500px;
+    animation: starsMove 55s linear infinite reverse;
+    opacity: 0.6;
+}
+
+@keyframes starsMove {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-350px);
+    }
+}
+
+/* نخلي محتوى القسم فوق النجوم */
+.museum-container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Responsive */
+
+
+/* =================================
+   القسم الرئيسي للثقوب السوداء
+================================= */
+
+
+.black-hole-section {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+
+    background-image: url("image/image_f70b2d-edited.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* طبقة التدرج فوق الخلفية */
+
+.black-hole-overlay {
+    position: absolute;
+    inset: 0;
+/* إضافة تدرج لوني من اليسار إلى اليمين */
+    background: linear-gradient(
+        90deg,
+        rgba(8, 3, 22, 0.95),
+        rgba(20, 5, 40, 0.55),
+        rgba(5, 2, 15, 0.15)
+    );
+
+    z-index: 1;
+}
+
+/*    تنسيق العنوان الرئيسي */
+
+
+.black-hole-title {
+    position: relative;
+    z-index: 3;
+    padding: 65px 7% 10px;
+    opacity: 1;
+}
+
+/* النص الصغير فوق العنوان */
+.black-hole-title > span {
+    color: #c7a4ff;
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+/* العنوان الرئيسي */
+/* ===== Typewriter: كتابة + مسح ===== */
+
+.black-hole-title h1 .TIT1,
+.black-hole-title h1 .TIT2 {
+    display: block;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* السطر الأول BLACK */
+.black-hole-title h1 .TIT1 {
+    animation: type1 10s steps(5) infinite;
+}
+
+/* السطر الثاني HOLE */
+.black-hole-title h1 .TIT2 {
+    animation: type2 10s steps(4) infinite;
+}
+
+/* السطر الأول: ينكتب أول، ويتمسح آخر */
+@keyframes TIT1 {
+    0% {
+        width: 0;
+    }
+
+    15% {
+        width: 5ch;
+    }
+
+    85% {
+        width: 5ch;
+    }
+
+    95%, 100% {
+        width: 0;
+    }
+}
+
+/* السطر الثاني: ينكتب بعد الأول، ويتمسح قبله */
+@keyframes TIT2 {
+    0%, 15% {
+        width: 0;
+    }
+
+    40% {
+        width: 4ch;
+    }
+
+    70% {
+        width: 4ch;
+    }
+
+    85%, 100% {
+        width: 0;
+    }
+}
+
+
+/*   منطقة المعلومات العلمية*/
+
+/* معلومات الثقوب السوداء */
+
+.black-hole-content {
+    position: relative;
+    z-index: 3;
+
+    width: 55%;
+    margin: 25px 0 60px 7%;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+
+    height: auto;
+    overflow: visible;
+    padding-right: 0;
+}
+
+/* الفقاعات */
+
+.info-bubble {
+    padding: 22px;
+
+    background: rgba(30, 15, 55, 0.55);
+    border: 1px solid rgba(190, 140, 255, 0.5);
+    border-radius: 22px;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 0 25px rgba(125, 50, 220, 0.2);
+
+    animation: bubbleFloat 4s ease-in-out infinite;
+    transition: 0.4s;
+}
+
+.bubble-one { animation-delay: 0s; }
+.bubble-two { animation-delay: 1s; }
+.bubble-three { animation-delay: 2s; }
+.bubble-four { animation-delay: 1.5s; }
+.bubble-five { animation-delay: 0.5s; }
+
+@keyframes bubbleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.info-bubble:hover {
+    border-color: #e0b3ff;
+    box-shadow: 0 0 30px rgba(190, 120, 255, 0.4);
+}
+
+.info-bubble span {
+    color: #c89aff;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.info-bubble h2 {
+    color: #d2aaff;
+    font-size: 19px;
+    margin: 15px 0 10px;
+}
+
+.info-bubble p {
+    color: #eee8f8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* تنسيق رائد الفضاء */
+
+.astronaut {
+    position: absolute;
+
+    width: 43%;
+    height: 75%;
+
+    right: 0;
+    top: 20%;
+
+    z-index: 2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation: floatAstronaut 5s ease-in-out infinite;
+}
+/* تنسيق صورة رائد الفضاء */
+
+.astronaut img {
+    width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 0 25px rgba(180, 100, 255, 0.4));
+}
+
+
+
+
+
+/* حركة طفو رائد الفضاء */
+@keyframes floatAstronaut {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-25px) rotate(3deg);
+    }
+
+}
+
+
+/* =========================================
+   توافق الهواتف
+========================================= */
+
+
+
+/* =========================================
+   القسم الأخير - تجربة رائد الفضاء
+========================================= */
+
+.astronaut-experience {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background: #03020a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* الفيديو */
+
+.astronaut-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+
+/* الطبقة السينمائية */
+
+.astronaut-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 2, 12, 0.85),
+            rgba(3, 2, 12, 0.35),
+            rgba(3, 2, 12, 0.15)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(3, 2, 12, 0.85),
+            transparent 35%,
+            rgba(3, 2, 12, 0.2)
+        );
+}
+
+
+/* حاوية النصوص */
+
+.astronaut-text-container {
+    position: relative;
+    z-index: 2;
+    width: 85%;
+    max-width: 1100px;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+}
+
+
+/* تنسيق النصوص */
+
+.astronaut-text {
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(30px);
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+
+/* العناوين الصغيرة */
+
+.astronaut-text span {
+    display: block;
+    color: #d9b66d;
+    font-size: 13px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+
+/* العناوين الرئيسية */
+
+.astronaut-text h1 {
+    font-size: clamp(30px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: 2px;
+    margin: 0;
+    text-shadow: 0 5px 25px rgba(0, 0, 0, 0.7);
+}
+
+
+/* الوصف */
+
+.astronaut-text p {
+    font-size: 17px;
+    color: #dedbe9;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+
+/* ظهور واختفاء النصوص */
+
+.text-one {
+    animation-name: astronautTextOne;
+}
+
+.text-two {
+    animation-name: astronautTextTwo;
+}
+
+.text-three {
+    animation-name: astronautTextThree;
+}
+
+.text-four {
+    animation-name: astronautTextFour;
+}
+
+.text-five {
+    animation-name: astronautTextFive;
+}
+
+
+@keyframes astronautTextOne {
+    0%, 3% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    5%, 17% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    20%, 100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes astronautTextTwo {
+    0%, 19% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    22%, 30% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    34%, 100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes astronautTextThree {
+    0%, 32% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    35%, 50% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    54%, 100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes astronautTextFour {
+    0%, 52% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    55%, 70% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    74%, 100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes astronautTextFive {
+    0%, 72% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    76%, 96% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+
+/* الشريط السفلي */
+
+.astronaut-footer {
+    position: absolute;
+    z-index: 3;
+    bottom: 35px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.65);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 18px;
+}
+
+.astronaut-footer span {
+    color: #d9b66d;
+}
+/* =========================================
+   CINEMATIC MOON EXPERIENCE
+========================================= */
+
+/* طبقة الإضاءة السينمائية */
+
+.moon-scene::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background:
+        radial-gradient(
+            circle at 70% 50%,
+            rgba(190, 170, 255, .13),
+            transparent 45%
+        );
+
+    opacity: 0;
+    animation: moonLight 30s infinite;
+}
+
+
+/* =========================================
+   غبار القمر المتحرك
+========================================= */
+
+.moon-scene::after {
+    content: "";
+    position: absolute;
+    inset: -50%;
+
+    z-index: 2;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, white 50%, transparent),
+        radial-gradient(1px 1px at 30% 70%, white 50%, transparent),
+        radial-gradient(2px 2px at 60% 40%, white 50%, transparent),
+        radial-gradient(1px 1px at 80% 80%, white 50%, transparent),
+        radial-gradient(2px 2px at 90% 15%, white 50%, transparent);
+
+    background-size: 300px 300px;
+
+    opacity: .25;
+
+    animation: moonDust 35s linear infinite;
+}
+
+
+/* حركة الغبار */
+
+@keyframes moonDust {
+
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(-100px, -180px, 0);
+    }
+
+}
+
+
+/* =========================================
+   إضاءة القمر
+========================================= */
+
+@keyframes moonLight {
+
+    0%, 5% {
+        opacity: 0;
+    }
+
+    15%, 85% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   المشهد الأول - اكتشاف أثر القدم
+========================================= */
+
+.scene-one {
+
+    background-size: 115% auto;
+
+    animation:
+        sceneOne 30s infinite,
+        cameraOne 30s infinite;
+
+}
+
+@keyframes cameraOne {
+
+    0%, 4% {
+        background-position: 65% center;
+    }
+
+    29% {
+        background-position: 40% center;
+    }
+
+    33%, 100% {
+        background-position: 40% center;
+    }
+
+}
+
+
+/* =========================================
+   المشهد الثاني - ظهور الأرض
+========================================= */
+
+.scene-two {
+
+    background-size: 115% auto;
+
+}
+
+.scene-two::before {
+
+    background:
+        radial-gradient(
+            circle at 65% 35%,
+            rgba(90, 130, 255, .28),
+            transparent 40%
+        );
+
+    animation: earthGlow 30s infinite;
+
+}
+
+
+@keyframes earthGlow {
+
+    0%, 35% {
+        opacity: 0;
+        transform: scale(.7);
+    }
+
+    45%, 60% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+
+    67%, 100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   المشهد الثالث - رائد الفضاء
+========================================= */
+
+.scene-three {
+
+    background-size: 115% auto;
+
+}
+
+
+/* حركة طفو رائد الفضاء */
+
+.walking-astronaut img {
+
+    animation: astronautFloat 4s ease-in-out infinite;
+
+}
+
+
+@keyframes astronautFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+
+/* =========================================
+   ظهور النص بطريقة سينمائية
+========================================= */
+
+/* =========================================
+   ظهور النصوص حسب توقيت كل مشهد
+========================================= */
+
+.scene-one .moon-content .moon-label,
+.scene-one .moon-content h1,
+.scene-one .moon-content p {
+
+    animation: textOne 30s infinite;
+
+}
+
+
+.scene-two .moon-content .moon-label,
+.scene-two .moon-content h2,
+.scene-two .moon-content p {
+
+    animation: textTwo 30s infinite;
+
+}
+
+
+.scene-three .moon-content .moon-label,
+.scene-three .moon-content h2,
+.scene-three .moon-content p {
+
+    animation: textThree 30s infinite;
+
+}
+
+@keyframes labelReveal {
+
+    0%, 5% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    10%, 27% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    32%, 100% {
+        opacity: 0;
+    }
+
+}
+
+
+@keyframes headingReveal {
+
+    0%, 7% {
+        opacity: 0;
+        transform: translateX(-60px);
+        filter: blur(10px);
+    }
+
+    13%, 27% {
+        opacity: 1;
+        transform: translateX(0);
+        filter: blur(0);
+    }
+
+    32%, 100% {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+}
+
+
+@keyframes paragraphReveal {
+
+    0%, 11% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    17%, 27% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    32%, 100% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   تأثير الإطار السينمائي
+========================================= */
+
+.moon-journey {
+
+    box-shadow:
+        inset 0 50px 100px rgba(0,0,0,.4),
+        inset 0 -50px 100px rgba(0,0,0,.5);
+
+}
+
+
+/* =========================================
+   تحسين حركة رائد الفضاء
+========================================= */
+
+.walking-astronaut {
+
+    filter:
+        drop-shadow(0 0 20px rgba(255,255,255,.15));
+
+}
+
+
+/* =========================================
+   تأثير الضوء على شريط التقدم
+========================================= */
+
+.moon-progress span {
+
+    box-shadow:
+        0 0 10px #c9a9ff,
+        0 0 25px #c9a9ff;
+
+}
+
+
+/* =========================================
+   الهواتف
+========================================= */
+
+
+
+/* زر الصوت */
+
+.sound-btn {
+    position: absolute;
+    z-index: 10;
+
+    bottom: 85px;
+    left: 7%;
+
+    padding: 8px 13px;
+
+    background: rgba(20, 15, 40, 0.65);
+    color: white;
+
+    border: 1px solid rgba(217, 182, 109, 0.6);
+    border-radius: 25px;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+.sound-btn:hover {
+    background: #d9b66d;
+    color: #080510;
+    transform: scale(1.05);
+}
+
+/* =====================================
+   ABOUT US SECTION
+===================================== */
+
+.about-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 120px 8% 30px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 80% 40%,
+        rgba(111, 45, 189, 0.25),
+        transparent 35%),
+        linear-gradient(135deg, #09051a, #170b32, #080518);
+
+    color: white;
+}
+
+/* النجوم */
+
+.about-stars {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 70% 20%, white, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 90% 70%, white, transparent);
+
+    background-size: 250px 250px;
+    animation: starsMove 25s linear infinite;
+
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+@keyframes starsMove {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-250px);
+    }
+}
+
+/* المحتوى الرئيسي */
+
+.about-container {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* النصوص */
+
+.about-text {
+    flex: 1;
+}
+
+.about-subtitle {
+    color: #bd8aff;
+    letter-spacing: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.about-text h1 {
+    font-size: 65px;
+    margin: 18px 0;
+
+    letter-spacing: 4px;
+}
+
+.about-text h1 span {
+    color: #b66cff;
+    text-shadow: 0 0 25px #a44dff;
+}
+
+.about-intro {
+    font-size: 20px;
+    color: #d7baff;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    max-width: 570px;
+
+    color: #c5bfd5;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* البطاقات */
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.about-card {
+    padding: 22px 15px;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(183, 124, 255, 0.25);
+
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+
+    transition: 0.4s;
+}
+
+.about-card:hover {
+    transform: translateY(-10px);
+
+    background: rgba(139, 68, 220, 0.15);
+
+    border-color: #bd82ff;
+
+    box-shadow: 0 0 25px rgba(157, 79, 255, 0.25);
+}
+
+.about-card h3 {
+    color: #c38aff;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #d0c9df;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* رائد الفضاء */
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 420px;
+
+    filter: drop-shadow(0 0 35px rgba(155, 80, 255, 0.4));
+
+    animation: astronautFloat 5s ease-in-out infinite;
+}
+
+@keyframes astronautFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-25px) rotate(3deg);
+    }
+}
+
+/* النهاية السينمائية */
+
+.about-ending {
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+    margin-top: 90px;
+}
+
+.about-ending h2 {
+    font-size: 27px;
+    letter-spacing: 5px;
+
+    color: white;
+
+    text-shadow: 0 0 20px #a855ff;
+}
+
+.about-ending p {
+    color: #bd8aff;
+    letter-spacing: 8px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+
+.about-footer {
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+    margin-top: 55px;
+    padding: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+.about-footer p {
+    color: #9990ad;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+
+/* =================================
+   SPACE BACKGROUND OBJECTS
+================================= */
+
+/* الكوكب الكبير */
+
+.space-planet {
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    right: -140px;
+    top: 15%;
+
+    border-radius: 50%;
+
+    background:
+    radial-gradient(circle at 30% 30%,
+    #d6b5ff,
+    #7135a9 35%,
+    #21103e 70%,
+    #080518);
+
+    box-shadow:
+    0 0 50px rgba(155, 75, 255, 0.35),
+    inset -30px -20px 60px #05020e;
+
+    opacity: 0.65;
+    z-index: 0;
+
+    animation: planetFloat 12s ease-in-out infinite;
+}
+
+@keyframes planetFloat {
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+/* كوكب صغير */
+
+.small-planet {
+    position: absolute;
+
+    width: 65px;
+    height: 65px;
+
+    left: 8%;
+    top: 25%;
+
+    border-radius: 50%;
+
+    background: radial-gradient(circle at 30% 30%,
+    #ffe3b0, #b77a51, #42233c);
+
+    box-shadow: 0 0 25px rgba(255, 180, 120, 0.3);
+
+    animation: smallPlanet 8s ease-in-out infinite;
+}
+
+@keyframes smallPlanet {
+    50% {
+        transform: translate(15px, -20px);
+    }
+}
+
+/* المذنب */
+
+.comet {
+    position: absolute;
+
+    width: 130px;
+    height: 3px;
+
+    top: 20%;
+    left: -150px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #b98aff,
+        white
+    );
+
+    box-shadow: 0 0 15px #bd8aff;
+
+    transform: rotate(-25deg);
+
+    animation: cometMove 12s linear infinite;
+}
+
+.comet::after {
+    content: "";
+
+    position: absolute;
+
+    right: -5px;
+    top: -5px;
+
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+
+    background: white;
+    box-shadow: 0 0 20px #c18aff;
+}
+
+@keyframes cometMove {
+    0% {
+        left: -150px;
+        top: 20%;
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    35% {
+        left: 110%;
+        top: 45%;
+        opacity: 0;
+    }
+
+    100% {
+        left: 110%;
+        opacity: 0;
+    }
+}
+
+/* الشهب */
+
+.shooting-star {
+    position: absolute;
+
+    width: 100px;
+    height: 2px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        white
+    );
+
+    transform: rotate(-35deg);
+
+    opacity: 0;
+
+    animation: shooting 5s linear infinite;
+}
+
+.star-one {
+    top: 20%;
+    left: 60%;
+    animation-delay: 2s;
+}
+
+.star-two {
+    top: 55%;
+    left: 25%;
+    animation-delay: 5s;
+}
+
+.star-three {
+    top: 75%;
+    left: 75%;
+    animation-delay: 8s;
+}
+
+@keyframes shooting {
+    0% {
+        transform: translate(0, 0) rotate(-35deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    35% {
+        transform: translate(-180px, 180px) rotate(-35deg);
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/*  التصميم المتجاوب Responsive */
+/* =========================================
+   RESPONSIVE DESIGN
+   JOURNEY TO SPACE
+   DESKTOP - TABLET - MOBILE
+========================================= */
+
+
+/* =========================================
+   1. DESKTOP
+   الشاشات الكبيرة: أكبر من 1024px
+========================================= */
+
+@media (min-width: 1025px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 1rem 5%;
+    }
+
+    .navbar ul {
+        gap: 1.5rem;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 0 6%;
+        padding-top: 4rem;
+    }
+
+    .hero-text {
+        max-width: 60%;
+    }
+
+    /* SOLAR SYSTEM */
+    .solar-system {
+        padding: 110px 8%;
+    }
+
+    .planets-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* GALAXY MUSEUM */
+    .galaxy-explorer {
+        grid-template-columns: 1fr 300px;
+    }
+
+    .galaxy-display {
+        min-height: 550px;
+    }
+
+    /* BLACK HOLE */
+    .black-hole-content {
+        width: 48%;
+    }
+
+    .astronaut {
+        width: 43%;
+        height: 75%;
+    }
+
+    /* MOON JOURNEY */
+    .moon-content {
+        max-width: 650px;
+    }
+
+    .walking-astronaut {
+        width: 340px;
+    }
+
+    /* ASTRONAUT EXPERIENCE */
+    .astronaut-text-container {
+        width: 85%;
+    }
+
+    /* ABOUT US */
+    .about-container {
+        flex-direction: row;
+    }
+
+    .about-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .about-image img {
+        max-width: 420px;
+    }
+
+}
+
+
+/* =========================================
+   2. TABLET
+   التابلت: من 577px إلى 1024px
+========================================= */
+
+@media (min-width: 577px) and (max-width: 1024px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 15px 3%;
+    }
+
+    .navbar ul {
+        gap: 12px;
+    }
+
+    .navbar ul a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+
+    /* HERO */
+   .hero {
+    padding: 120px 5% 60px;
+    background-position: center, right center;
+   background-size: auto, auto 100%;
+    background-color: #160d35;
+    background-repeat: no-repeat;
+}
+   
+
+    .hero-text {
+        max-width: 75%;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+ .bubble {
+   
+    right: 23%;
+    bottom: 24%;
+    width: 170px;
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.4;
+    z-index: 5;
+}
+
+    /* SOLAR SYSTEM */
+    .solar-system {
+        padding: 90px 5%;
+    }
+
+    .planets-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .solar-header h2 {
+        font-size: 38px;
+    }
+
+    .sun-card {
+        gap: 15px;
+    }
+
+
+    /* GALAXY MUSEUM */
+    .galaxy-museum {
+        padding: 80px 5%;
+    }
+
+    .galaxy-explorer {
+        grid-template-columns: 1fr;
+    }
+
+    .galaxy-display {
+        min-height: 450px;
+    }
+
+    .galaxy-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .nav-title,
+    .navigation-footer {
+        grid-column: 1 / -1;
+    }
+
+    .galaxy-description {
+        left: 25px;
+        right: 25px;
+        max-width: 90%;
+    }
+
+
+    /* BLACK HOLE */
+    .black-hole-section {
+        background-attachment: scroll;
+    }
+
+    .black-hole-title {
+        padding: 55px 5% 10px;
+    }
+
+    .black-hole-content {
+    width: 55%;
+    margin-left: 5%;
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+    overflow: visible;
+}
+    .astronaut {
+        width: 42%;
+        height: 60%;
+        top: 25%;
+    }
+
+
+    /* MOON JOURNEY */
+    .moon-scene {
+        padding: 0 6%;
+        background-position: center;
+    }
+
+    .moon-content h1,
+    .moon-content h2 {
+        font-size: 48px;
+    }
+
+    .moon-content p {
+        font-size: 15px;
+        max-width: 420px;
+    }
+
+    .walking-astronaut {
+        width: 250px;
+        right: 3%;
+    }
+
+
+    /* ASTRONAUT EXPERIENCE */
+    .astronaut-text-container {
+        width: 90%;
+    }
+
+    .astronaut-text h1 {
+        font-size: 45px;
+    }
+
+    .astronaut-text p {
+        font-size: 15px;
+    }
+
+
+    /* ABOUT US */
+    .about-section {
+        padding: 100px 5% 30px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text h1 {
+        font-size: 55px;
+    }
+
+    .about-description {
+        margin: auto;
+    }
+
+    .about-image img {
+        max-width: 320px;
+    }
+
+    .about-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .about-ending {
+        margin-top: 50px;
+    }
+
+
+    /* SPACE BACKGROUND OBJECTS */
+    .space-planet {
+        width: 250px;
+        height: 250px;
+    }
+
+    .small-planet {
+        width: 50px;
+        height: 50px;
+    }
+
+}
+
+
+/* =========================================
+   3. MOBILE
+   الهواتف: 576px وأقل
+========================================= */
+
+@media (max-width: 576px) {
+
+
+    /* NAVBAR */
+    .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 12px;
+}
+
+
+   .navbar ul {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 16px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 3px 0 7px;
+    scrollbar-width: none;
+}
+
+.navbar ul a {
+    font-size: 10px;
+}
+
+    
+    .logo {
+    font-size: 17px;
+}
+
+
+
+    /* HERO */
+   .hero {
+    min-height: 100svh;
+    height: 100svh;
+
+    padding: 110px 6% 100px;
+
+    align-items: flex-start;
+
+    background-position: center, 58% center;
+    background-size: auto, cover;
+    background-repeat: no-repeat;
+}
+
+.hero-text {
+    max-width: 85%;
+    margin-top: auto;
+    margin-bottom: 100px;
+}
+
+
+.hero h1 {
+    font-size: clamp(32px, 9vw, 40px);
+    line-height: 1.15;
+}
+
+.hero p {
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 95%;
+}
+
+.hero .btn {
+    padding: 11px 20px;
+    font-size: 12px;
+}
+
+.bubble {
+    position: absolute;
+
+    right: 4%;
+    bottom: 17%;
+
+    width: 125px;
+    max-width: none;
+
+    box-sizing: border-box;
+
+    padding: 9px 7px;
+
+    font-size: 9px;
+    line-height: 1.5;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    z-index: 5;
+}
+
+.bubble::after {
+    width: 10px;
+    height: 10px;
+    right: -6px;
+    bottom: 15px;
+}
+    /* SOLAR SYSTEM */
+    .solar-system {
+        padding: 70px 5%;
+    }
+
+    .solar-header h2 {
+        font-size: 30px;
+    }
+
+    .solar-header p {
+        font-size: 14px;
+    }
+
+    .sun-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .sun-card img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .planet-info h3 {
+        font-size: 25px;
+    }
+
+    .planets-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .planet-card {
+        padding: 15px 8px;
+    }
+
+    .planet-card img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .planet-card h3 {
+        font-size: 15px;
+    }
+
+    .planet-card p {
+        font-size: 11px;
+    }
+
+
+    /* GALAXY MUSEUM */
+    .galaxy-museum {
+        padding: 70px 5%;
+    }
+
+    .museum-heading h2 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .museum-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .galaxy-explorer {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .galaxy-display {
+        min-height: 420px;
+    }
+
+    .galaxy-description {
+        left: 15px;
+        right: 15px;
+        bottom: 20px;
+        max-width: none;
+    }
+
+    .galaxy-navigation {
+        padding: 15px;
+        display: block;
+    }
+
+    .galaxy-option {
+        padding: 15px 8px;
+        gap: 10px;
+    }
+
+    .galaxy-option h4 {
+        font-size: 11px;
+    }
+
+    .galaxy-option small {
+        font-size: 9px;
+    }
+
+    .museum-footer {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 35px;
+    }
+
+    .museum-footer p {
+        font-size: 11px;
+    }
+
+
+    /* BLACK HOLE */
+    .black-hole-section {
+        min-height: 100vh;
+        padding-bottom: 40px;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .black-hole-title {
+        padding: 45px 5% 10px;
+    }
+
+    .black-hole-title > span {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .black-hole-title h1 {
+        font-size: clamp(35px, 9vw, 45px);
+        letter-spacing: 2px;
+    }
+
+   .black-hole-content {
+    width: 88%;
+    margin: 20px auto;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    height: auto;
+    overflow: visible;
+}
+
+.info-bubble {
+    padding: 18px;
+}
+
+    .info-box {
+        padding: 15px;
+    }
+
+    .info-box h2 {
+        font-size: 19px;
+    }
+
+    .info-box p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .black-hole-fact {
+        padding: 15px;
+    }
+
+    .black-hole-fact h3 {
+        font-size: 18px;
+    }
+
+    .astronaut {
+        width: 45%;
+        height: 30%;
+        right: 0;
+        top: auto;
+        bottom: 0;
+        opacity: 0.5;
+    }
+
+    .scroll-indicator {
+        left: 5%;
+        bottom: 10px;
+        font-size: 9px;
+    }
+
+
+    /* MOON JOURNEY */
+    .moon-journey {
+        min-height: 600px;
+    }
+
+    .moon-scene {
+        padding: 0 6%;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .moon-content {
+        max-width: 100%;
+    }
+
+    .moon-content h1,
+    .moon-content h2 {
+        font-size: 35px;
+    }
+
+    .moon-content p {
+        font-size: 13px;
+        line-height: 1.7;
+        max-width: 100%;
+    }
+
+    .moon-label {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .walking-astronaut {
+        width: 160px;
+        right: 0;
+    }
+
+    .scene-number {
+        font-size: 10px;
+        bottom: 20px;
+    }
+
+    .sound-btn {
+        bottom: 55px;
+        left: 5%;
+        padding: 7px 10px;
+        font-size: 8px;
+    }
+
+
+    /* ASTRONAUT EXPERIENCE */
+    .astronaut-experience {
+        min-height: 550px;
+    }
+
+    .astronaut-video {
+        object-position: 60% center;
+    }
+
+    .astronaut-overlay {
+        background: rgba(3, 2, 12, 0.65);
+    }
+
+    .astronaut-text-container {
+        width: 90%;
+    }
+
+    .astronaut-text h1 {
+        font-size: 30px;
+    }
+
+    .astronaut-text p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .astronaut-text span {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .astronaut-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+        bottom: 20px;
+        left: 5%;
+        right: 5%;
+    }
+
+
+    /* ABOUT US */
+    .about-section {
+        padding: 90px 5% 25px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-text h1 {
+        font-size: 38px;
+    }
+
+    .about-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .about-intro {
+        font-size: 15px;
+    }
+
+    .about-description {
+        font-size: 13px;
+        margin: auto;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .about-card {
+        padding: 18px 12px;
+    }
+
+    .about-image img {
+        max-width: 250px;
+    }
+
+    .about-ending {
+        margin-top: 40px;
+    }
+
+    .about-ending h2 {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+
+    .about-ending p {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .about-footer {
+        margin-top: 30px;
+    }
+
+    .about-footer p {
+        font-size: 9px;
+    }
+
+
+    /* SPACE BACKGROUND OBJECTS */
+    .space-planet {
+        width: 180px;
+        height: 180px;
+        right: -100px;
+    }
+
+    .small-planet {
+        width: 35px;
+        height: 35px;
+    }
+
+    .comet {
+        width: 80px;
+    }
+
+    .shooting-star {
+        width: 60px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE TOUCH DEVICES
+   إظهار المعلومات بدون Hover
+========================================= */
+
+@media (hover: none) {
+
+    .planet-card .secret,
+    .sun-card .secret {
+        max-height: none;
+        opacity: 1;
+    }
+
+    .galaxy-description {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =================================
+   FIX - MOON JOURNEY SCENES
+================================= */
+
+.moon-journey {
+    position: relative;
+    height: 100vh;
+    min-height: 650px;
+    overflow: hidden;
+}
+
+.moon-journey .moon-scene {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* توحيد حجم خلفيات المشاهد */
+
+.moon-journey .scene-one,
+.moon-journey .scene-two,
+.moon-journey .scene-three {
+    background-size: cover;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Space Crew</title>
+
+<link rel="stylesheet" href="crew.css">
+
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+
+    <h1>🚀 SPACE CREW</h1>
+    <p class="subtitle">Manage Your Space Crew Members</p>
+
+    <form id="crudForm">
+
+        <input type="text" id="name"
+               placeholder="Enter member name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter member email" required>
+
+        <button type="submit" id="submitBtn">
+            ➕ Add Member
+        </button>
+
+    </form>
+
+    <input type="text" id="search"
+           placeholder="🔍 Search by name or email">
+
+    <ul id="userList"></ul>
+
+</div>
+
+<script src="crew.js"></script>
+
+
+</body>
+</html>
